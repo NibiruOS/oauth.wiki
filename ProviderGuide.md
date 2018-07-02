@@ -1,0 +1,4 @@
+# Provider Guide
+The [OAuth2Provider](../blob/master/org.nibiru.oauth.core/src/main/java/org/nibiru/oauth/core/api/OAuth2Provider.java) allows getting information required to login against a given provider. If you have a custom OAuth2 service, you can just write a class that implement this interface.
+
+The [OAuth2Providers](../blob/master/org.nibiru.oauth.core/src/main/java/org/nibiru/oauth/core/impl/OAuth2Providers.java) enumeration contains implementations for common OAuth2 providers. The supported list is still short, but we are going to add providers as needed. Meanwhile, you can inject your custom implementation.
