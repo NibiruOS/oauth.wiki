@@ -1,4 +1,4 @@
 # Reference Documentation
 1. [Setup](Setup)
-1. [UserGuide](UserGuide)
-1. [ProviderGuide](ProviderGuide)
+1. [User Guide](UserGuide)
+1. [Provider Guide](ProviderGuide)
